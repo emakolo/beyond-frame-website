@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beyond Frame | Photo and video, Toronto, Hamilton &amp; GTA</title>
+<meta name="description" content="Beyond Frame: photography, videography and social media content in Toronto, Hamilton and the GTA.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{background:#000;color:#fff;font:16px/1.6 "Helvetica Neue",Helvetica,Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid #fff;outline-offset:3px}
+nav{position:sticky;top:0;z-index:5;background:#000;border-bottom:1px solid #333;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;padding:12px 16px}
+.brand{font-weight:800;font-size:14px;letter-spacing:.08em}
+.links{display:flex;gap:12px;align-items:center;font-size:13px}
+.btn{display:inline-block;background:#fff;color:#000;border:1px solid #fff;padding:14px 24px;font:700 15px inherit;font-family:inherit;cursor:pointer}
+.btn.line{background:transparent;color:#fff}
+nav .btn{padding:6px 14px;font-size:13px}
+.hero{min-height:calc(100svh - 58px);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:48px 20px;gap:28px}
+.frame{width:180px;height:180px;display:grid;place-items:center;background:linear-gradient(#fff,#fff) 0 0,linear-gradient(#fff,#fff) 100% 0,linear-gradient(#fff,#fff) 0 100%,linear-gradient(#fff,#fff) 100% 100%;background-size:32px 1px;background-repeat:no-repeat;border-inline:1px solid #444;font-size:56px;font-weight:900}
+.frame img{max-width:130px;max-height:130px}
+h1,h2{font-weight:900;letter-spacing:-.035em;line-height:.98}
+h1{font-size:clamp(44px,10vw,120px);max-width:11ch}
+h2{font-size:clamp(36px,7vw,80px);margin-bottom:36px}
+h3{font-size:26px;line-height:1.15;margin-bottom:10px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+section,footer{border-top:1px solid #333;padding:72px 20px;max-width:1200px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:4px}
+.item{position:relative;aspect-ratio:4/5;overflow:hidden;background:#000;border:1px solid #333;color:#aaa;cursor:pointer}
+.item::before{content:attr(data-label);position:absolute;inset:0;display:grid;place-items:center;font-size:12px}
+.item img,.item video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1);transition:transform .5s,filter .5s}
+.item:hover img,.item:hover video{transform:scale(1.05);filter:none}
+.play{position:absolute;left:8px;bottom:8px;background:#000;color:#fff;padding:2px 10px;font-size:12px}
+.cols{display:grid;gap:40px}
+.cols article{border-top:1px solid #fff;padding-top:20px}
+.price{margin-top:16px;font-weight:700}
+.photo{margin-bottom:16px;max-width:420px}
+form{display:grid;gap:18px;max-width:640px}
+label{display:grid;gap:6px;font-size:14px}
+input,select,textarea{width:100%;background:#000;color:#fff;border:0;border-bottom:1px solid #777;border-radius:0;padding:10px 0;font:16px inherit;font-family:inherit;color-scheme:dark}
+#done{border:1px solid #fff;padding:16px}
+footer p{margin-top:8px}
+footer img{max-width:90px}
+dialog{margin:auto;background:#000;color:#fff;border:1px solid #fff;padding:8px;max-width:96vw}
+dialog::backdrop{background:rgba(0,0,0,.94)}
+dialog img,dialog video{display:block;max-width:92vw;max-height:80vh}
+dialog .btn{margin-bottom:8px;padding:6px 14px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(4,1fr)}.cols{grid-template-columns:repeat(3,1fr)}.cols.two{grid-template-columns:repeat(2,1fr)}section,footer{padding:120px 40px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<nav>
+<a class="brand" href="#top">BEYOND FRAME</a>
+<div class="links"><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a class="btn" href="#book">Book</a></div>
+</nav>
+<header class="hero" id="top">
+<img src="images/banner.webp" alt="Beyond Frame banner" style="width:100%;max-width:1100px;display:block;margin:0 auto">
+<h1><span style="font-family:Impact,'Arial Narrow Bold',sans-serif;letter-spacing:.04em;text-transform:uppercase">Your moment, shot properly.</span></h1>
+<p>Photography, videography and social media content.<br>Toronto, Hamilton &amp; GTA.</p>
+<div class="actions"><a class="btn" href="#book">Book a shoot</a><a class="btn line" href="#work">See our work</a></div>
+</header>
+<section id="work">
+<h2>Our work</h2>
+<div class="grid">
+<button class="item" data-label="Birthday shoot — Toronto"><img src="images/work-01.jpg" alt="Birthday shoot 1" loading="lazy" onerror="this.remove()"></button>
+<button class="item" data-label="Birthday shoot — Toronto"><img src="images/work-02.jpg" alt="Birthday shoot 2" loading="lazy" onerror="this.remove()"></button>
+<button class="item" data-label="TODO work-03.jpg"><img src="images/work-03.jpg" alt="Birthday shoot 3" loading="lazy" onerror="this.remove()"></button>
+<button class="item" data-label="TODO work-04.jpg"><img src="images/work-04.jpg" alt="Birthday shoot 4" loading="lazy" onerror="this.remove()"></button>
+<button class="item" data-label="TODO work-05.jpg"><img src="images/work-05.jpg" alt="Birthday shoot 5" loading="lazy" onerror="this.remove()"></button>
+<button class="item" data-label="TODO work-06.jpg"><img src="images/work-06.jpg" alt="Birthday shoot 6" loading="lazy" onerror="this.remove()"></button>
+
+
+
+
+
+
+<button class="item" data-label="Birthday shoot — Hamilton"><video src="videos/clip-01-web.mp4#t=0.1" preload="metadata" muted playsinline onerror="this.remove()"></video><span class="play">Play</span></button>
+<button class="item" data-label="Birthday shoot — Hamilton"><video src="videos/clip-02-web.mp4#t=0.1" preload="metadata" muted playsinline onerror="this.remove()"></video><span class="play">Play</span></button>
+<button class="item" data-label="Birthday shoot — Hamilton"><video src="videos/clip-03-web.mp4#t=0.1" preload="metadata" muted playsinline onerror="this.remove()"></video><span class="play">Play</span></button>
+<button class="item" data-label="Birthday shoot — Hamilton"><video src="videos/clip-04-web.mp4#t=0.1" preload="metadata" muted playsinline onerror="this.remove()"></video><span class="play">Play</span></button>
+
+<button class="item" data-label="Birthday shoot — Hamilton"><video src="videos/clip-05-web.mp4#t=0.1" preload="metadata" muted playsinline onerror="this.remove()"></video><span class="play">Play</span></button>
+
+<button class="item" data-label="TODO clip-06.mp4"><video src="videos/clip-06-web.mp4#t=0.1" preload="metadata" muted playsinline onerror="this.remove()"></video><span class="play">Play</span></button>
+
+<button class="item" data-label="TODO clip-07.mp4"><video src="videos/clip-07-web.mp4#t=0.1" preload="metadata" muted playsinline onerror="this.remove()"></video><span class="play">Play</span></button>
+
+<button class="item" data-label="TODO work-07.jpg"><img src="images/work-07.jpg" alt="Shoot 7" loading="lazy" onerror="this.remove()"></button>
+
+<button class="item" data-label="TODO work-08.jpg"><img src="images/work-08.jpg" alt="Shoot 8" loading="lazy" onerror="this.remove()"></button>
+
+<button class="item" data-label="TODO work-09.jpg"><img src="images/work-09.jpg" alt="Shoot 9" loading="lazy" onerror="this.remove()"></button>
+
+<button class="item" data-label="TODO work-10.jpg"><img src="images/work-10.jpg" alt="Shoot 10" loading="lazy" onerror="this.remove()"></button>
+</div>
+</section>
+<section id="services">
+<h2>Services</h2>
+<div class="cols">
+<article><h3>Photography</h3><p>Birthday and event coverage, from candid moments to group shots. Edited photos delivered digitally.</p><p class="price">Starting at $___ <small>TODO</small></p></article>
+<article><h3>Videography</h3><p>Event filming edited into a highlight video you can keep and share.</p><p class="price">Starting at $___ <small>TODO</small></p></article>
+<article><h3>Social Media Content</h3><p>Short vertical clips and photos made for posting on your social accounts.</p><p class="price">Starting at $___ <small>TODO</small></p></article>
+</div>
+</section>
+<section id="about">
+<h2>Meet us</h2>
+<div class="cols two">
+<article><div class="item photo" data-label="TODO edwin.jpg"><img src="images/edwin.jpg" alt="Edwin with his camera" loading="lazy" onerror="this.remove()"></div><h3>Edwin</h3><p>Videography and photography. Edwin films your day so you can watch it back, and shoots photos too.</p></article>
+<article><div class="item photo" data-label="TODO finey.jpg"><img src="images/finey.jpg" alt="Finey with a camera" loading="lazy" onerror="this.remove()"></div><h3>Finey</h3><p>Photography, videography and editing. Finey shoots stills and video, and edits the final photos and clips.</p></article>
+</div>
+</section>
+<section id="book">
+<h2>Book a shoot</h2>
+<form id="form">
+<label>Name<input name="Name" required autocomplete="name"></label>
+<label>Email or phone<input name="Email or phone" required></label>
+<label>Event date<input type="date" name="Event date"></label>
+<label>Event type<select name="Event type"><option>Birthday</option><option>Event</option><option>Social media content</option><option>Other</option></select></label>
+<label>Location<input name="Location"></label>
+<label>Message<textarea name="Message" rows="4"></textarea></label>
+<button class="btn" type="submit">Open booking email</button>
+<p id="done" role="status" hidden>Your email app should now open. Press send there to finish your booking request. If nothing opened, email beyondframestudiosco@gmail.com.</p>
+</form>
+</section>
+<footer>
+<img src="images/logo.png" alt="Beyond Frame" onerror="this.replaceWith('BEYOND FRAME')">
+<p>Beyond the Moment.</p>
+<p>Photography, Videography, Social Media Content</p>
+<p><a href="mailto:beyondframestudiosco@gmail.com">beyondframestudiosco@gmail.com</a></p>
+<p>Edwin: <a href="tel:+16478031720">647-803-1720</a></p>
+<p>Finey: <a href="tel:+19056173177">905-617-3177</a></p>
+<p>Instagram: coming soon</p>
+<p>© <span id="year">2026</span> Beyond Frame</p>
+</footer>
+<dialog id="box"><button class="btn" id="close">Close</button><div id="view"></div></dialog>
+<script>
+const $=id=>document.getElementById(id);
+$('year').textContent=new Date().getFullYear();
+document.querySelectorAll('.grid .item').forEach(b=>b.onclick=()=>{
+  const m=b.querySelector('img,video'); if(!m) return;
+  const c=m.cloneNode();
+  if(c.tagName==='VIDEO'){c.controls=true;c.muted=false;c.autoplay=true}
+  $('view').replaceChildren(c); $('box').showModal();
+});
+$('close').onclick=()=>$('box').close();
+$('box').onclose=()=>$('view').replaceChildren();
+$('form').onsubmit=e=>{
+  e.preventDefault();
+  const body=[...new FormData(e.target)].map(([k,v])=>k+': '+v).join('\r\n');
+  $('done').hidden=false;
+  location.href='mailto:beyondframestudiosco@gmail.com?subject='+encodeURIComponent('Booking Beyond Frame')+'&body='+encodeURIComponent(body);
+};
+</script>
+</body>
+</html>
